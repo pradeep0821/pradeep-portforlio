@@ -607,7 +607,7 @@ function App() {
 
           <a
             className="button-primary contact-button"
-            href="mailto:your.email@example.com"
+            href="mailto: yadeepjoshi005@gmail.com"
           >
             Say hello <NorthEast />
           </a>
@@ -629,7 +629,7 @@ function App() {
               <span className="linkedin-text">in</span> LinkedIn
             </a>
 
-            <a href="mailto:your.email@example.com">
+            <a href="mailto:yadeepjoshi005@gmail.com">
               <Mail /> Email
             </a>
           </div>
